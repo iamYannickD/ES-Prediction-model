@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+title: "ES Prediction Model: flagging environmental surveillance sites with late sample arrival at the polio laboratory"
+type: software
+authors:
+  - family-names: Doungmo
+    given-names: Yannick
+license: MIT
+repository-code: "https://github.com/iamYannickD/ES-Prediction-model"
+keywords:
+  - polio
+  - environmental surveillance
+  - R
+  - WHO African Region
